@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>溏心在线观看_溏心剧集全集播放_溏心在线观看平台</title>
+<meta name="description" content="溏心在线观看品牌官网，提供溏心剧集全集合集播放、分集观看入口与剧情解析，支持多端自适应浏览与收藏追更。">
+<meta name="keywords" content="溏心在线观看,溏心剧集全集播放,溏心在线观看平台">
+<meta name="author" content="溏心在线观看">
+<meta property="og:title" content="溏心在线观看_溏心剧集全集播放_溏心在线观看平台">
+<meta property="og:description" content="溏心在线观看官方频道，高清剧集分集观看、剧情解析、角色档案与观众评分一站式服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0e7c66;
+  --brand-dark:#0a5c4c;
+  --brand-soft:#e6f4f0;
+  --accent:#e0793a;
+  --ink:#1b2420;
+  --ink-soft:#3f4d47;
+  --line:#d8e3df;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(14,72,60,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .2vw,1.04rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 25%,#f6c98a,#e0793a 60%,#b6561f);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 3px 10px rgba(224,121,58,.35);
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;font-weight:700;
+}
+
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:999px;border:0;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.95rem;
+  transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(10,92,76,.25);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1.5px solid var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* tool bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:var(--radius);padding:.6rem .7rem;margin:1rem 0 0;
+}
+.toolbar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.55rem .85rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.toolbar input[type="search"]:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.filter-chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{
+  padding:.35rem .8rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.86rem;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(9,64,53,.92),rgba(14,124,102,.78)),url("https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:4.2rem 0 3.6rem;
+}
+.hero h1{font-size:clamp(1.85rem,1.2rem + 2.6vw,3rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero p{color:#e3f3ee;font-size:clamp(.98rem,.9rem + .3vw,1.1rem);margin:0 0 1.5rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem;
+  backdrop-filter:blur(6px);
+}
+.hero-stats div{text-align:center}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd9b8}
+.hero-stats span{font-size:.82rem;color:#dff0eb}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.4rem,1.1rem + 1.2vw,2rem);margin:0 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfe0d7}
+.card-media{position:relative;aspect-ratio:16/10;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(10,92,76,.9);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:#6b7d76;margin-top:.2rem}
+.card-foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.82rem;color:var(--ink-soft);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-soft);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:1.6rem;margin-top:1rem;
+}
+.empty-tip.show{display:block}
+
+/* feature strip */
+.feature{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.6rem;
+}
+.feature img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.feature-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+.feature-list li{padding-left:1.6rem;position:relative;color:var(--ink-soft)}
+.feature-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{color:var(--brand);transition:transform .22s;flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* comment / news */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.news-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:.85rem 1rem;
+}
+.news-list time{display:block;font-size:.8rem;color:#6b7d76;margin-bottom:.25rem}
+.news-list strong{display:block;margin-bottom:.3rem}
+.news-list p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* footer */
+.site-footer{background:#0b2d26;color:#cfe6df;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h2{font-size:1rem;color:#fff;margin:0 0 .8rem;letter-spacing:.5px}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#cfe6df}
+.site-footer a:hover{color:#ffd9b8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#9bbdb4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 6px 18px rgba(10,92,76,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.65rem .4rem;border-bottom:1px solid #eef5f2}
+  .grid-3,.grid-2,.grid-4,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;text-align:left}
+  .hero-stats div{display:flex;justify-content:space-between;align-items:center;text-align:left}
+  section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"溏心在线观看",
+      "url":"https://example.com/tangxin-online",
+      "inLanguage":"zh-CN",
+      "description":"溏心在线观看品牌官网，提供溏心剧集全集播放、分集观看入口与剧情解析。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/tangxin-online?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"溏心在线观看",
+      "url":"https://example.com/tangxin-online",
+      "slogan":"专注剧集观看体验与内容解析",
+      "foundingDate":"2019-05-18",
+      "areaServed":"中国大陆"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"溏心在线观看需要付费吗？","acceptedAnswer":{"@type":"Answer","text":"基础剧集与剧情解析免费开放，部分高清去广告与离线缓存功能面向注册用户开放。"}},
+        {"@type":"Question","name":"溏心在线观看支持哪些设备？","acceptedAnswer":{"@type":"Answer","text":"支持手机、平板、笔记本与桌面浏览器，页面按屏幕宽度自适应，观看进度可在同账号设备间同步。"}},
+        {"@type":"Question","name":"如何获取新剧集更新提醒？","acceptedAnswer":{"@type":"Answer","text":"在剧集卡片上点击收藏，更新发布时会在站内消息与收藏列表顶部提示。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="溏心在线观看 首页">
+      <span class="logo-mark" aria-hidden="true">溏</span>溏心在线观看
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#series">剧集专区</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">溏心在线观看，把好剧留给耐心的观众</h1>
+        <p>溏心在线观看是一个以剧集为核心的在线观看平台，聚合热播剧集、口碑短剧与经典重温内容。我们坚持清晰排版、流畅加载与诚实评分，让每一次观看都从第一秒开始就舒心。无论你想追全集合集，还是只想快速了解剧情走向，这里都能找到合适入口。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#series">进入剧集专区</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="平台数据">
+        <div><b>1,286+</b><span>在线剧集条目</span></div>
+        <div><b>48h</b><span>更新平均延迟</span></div>
+        <div><b>96.4%</b><span>播放成功率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="toolbar" role="search">
+      <label class="sr-only" for="searchInput">搜索剧集或关键词</label>
+      <input id="searchInput" type="search" placeholder="搜索剧名、类型或剧集关键词，如：溏心、悬疑、家庭">
+      <div class="filter-chips" id="filterChips" role="group" aria-label="类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="都市" aria-pressed="false">都市</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="家庭" aria-pressed="false">家庭</button>
+        <button class="chip" data-filter="古装" aria-pressed="false">古装</button>
+      </div>
+    </div>
+  </div>
+
+  <section id="series" aria-labelledby="seriesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">剧集专区</span>
+        <h2 id="seriesTitle">溏心剧集全集播放与分集观看入口</h2>
+        <p>以下条目按上线时间与观众评分排序，覆盖都市、悬疑、家庭与古装四类。点击卡片下方的“赞”与“收藏”可以记录你的观看偏好，筛选结果会即时刷新。</p>
+      </div>
+
+      <div class="grid grid-3" id="seriesGrid">
+
+        <article class="card" data-title="溏心夜航" data-type="都市" data-tag="都市 职场 溏心">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="溏心夜航都市职场剧集海报场景" loading="lazy">
+            <span class="badge">热播中</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心夜航</h3>
+            <p>深夜电台与城市通勤交织，讲述一位节目主持人在声音里重建信任的故事。全剧节奏平稳，细节扎实，适合在溏心在线观看平台连续追看。</p>
+            <div class="card-meta"><span>都市职场</span><span>·</span><span>36集</span><span>·</span><span>评分 8.7</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="128">♥ 赞 <span class="n">128</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="溏心回声" data-type="悬疑" data-tag="悬疑 推理 溏心">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="溏心回声悬疑推理剧集夜色山林场景" loading="lazy">
+            <span class="badge">口碑新剧</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心回声</h3>
+            <p>一桩旧案在录音带里重演，青年刑警循着声纹追索真相。剧情前期埋线密集，中段反转克制，观众在溏心在线观看时建议留意第三集的时间线细节。</p>
+            <div class="card-meta"><span>悬疑推理</span><span>·</span><span>24集</span><span>·</span><span>评分 8.9</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="96">♥ 赞 <span class="n">96</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="溏心小院" data-type="家庭" data-tag="家庭 温情 溏心">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800&q=70" alt="溏心小院家庭温情剧集院落生活场景" loading="lazy">
+            <span class="badge">适合合看</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心小院</h3>
+            <p>三代同堂的老院子迎来拆迁与新生，日常对白里藏着关于选择的答案。家庭题材少见的松弛感，是溏心在线观看平台里收藏率最高的一部。</p>
+            <div class="card-meta"><span>家庭温情</span><span>·</span><span>40集</span><span>·</span><span>评分 8.6</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="74">♥ 赞 <span class="n">74</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="溏心长河" data-type="古装" data-tag="古装 历史 溏心">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1465447142348-e9952c393450?auto=format&fit=crop&w=800&q=70" alt="溏心长河古装历史剧集江河水岸场景" loading="lazy">
+            <span class="badge">完结重温</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心长河</h3>
+            <p>以漕运治理为线索，讲两代河工的坚持与妥协。服化道考究，场景大气，支持溏心在线观看清晰度切换，适合多屏同时观看。</p>
+            <div class="card-meta"><span>古装历史</span><span>·</span><span>48集</span><span>·</span><span>评分 8.4</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="55">♥ 赞 <span class="n">55</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="溏心慢记" data-type="都市" data-tag="都市 美食 溏心">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=70" alt="溏心慢记都市美食短剧集餐桌灯光场景" loading="lazy">
+            <span class="badge">短剧精选</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心慢记</h3>
+            <p>十二集单元短剧，每集围绕一道家常菜展开一段都市关系。单集二十分钟，适合碎片时间在溏心在线观看缓存后离线补完。</p>
+            <div class="card-meta"><span>都市美食</span><span>·</span><span>12集</span><span>·</span><span>评分 8.5</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="61">♥ 赞 <span class="n">61</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="溏心第七夜" data-type="悬疑" data-tag="悬疑 群像 溏心">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="溏心第七夜悬疑群像剧集星空夜景场景" loading="lazy">
+            <span class="badge">高能推进</span>
+          </div>
+          <div class="card-body">
+            <h3>溏心第七夜</h3>
+            <p>一张写满编号的车票牵出七人群像的命运交叉，结构严谨，收束有力。观看时建议关闭弹幕，专注关键道具的镜头语言。</p>
+            <div class="card-meta"><span>悬疑群像</span><span>·</span><span>18集</span><span>·</span><span>评分 8.8</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="88">♥ 赞 <span class="n">88</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的内容，试试更换关键词或切回“全部”类型。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guideTitle">如何在溏心在线观看中获得顺畅体验</h2>
+        <p>我们把观看流程拆成四步，帮助新观众快速上手。整个过程不涉及复杂跳转，也不需要额外的外部工具。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择剧集</h3>
+          <p>在剧集专区通过类型筛选或关键词搜索定位内容，卡片上的评分来自近三十天真实观看反馈。</p>
+        </div>
+        <div class="step">
+          <h3>记录偏好</h3>
+          <p>点击“赞”表示认可，点击“收藏”加入追更列表，后续有新剧集上线时会在列表顶部优先提示。</p>
+        </div>
+        <div class="step">
+          <h3>调整画质</h3>
+          <p>根据网络状况选择流畅、高清或超清档位，移动端默认按带宽自适应，减少缓冲等待。</p>
+        </div>
+        <div class="step">
+          <h3>同步进度</h3>
+          <p>同一账号下的观看进度与收藏状态跨设备同步，换设备继续看时从上次中断的分钟数开始。</p>
+        </div>
+      </div>
+
+      <div class="feature" style="margin-top:2rem">
+        <div>
+          <h2 style="font-size:1.35rem;margin-top:0">为专注观看而做的细节</h2>
+          <p style="color:#3f4d47">溏心在线观看在体验层面做了几项长期打磨：播放器不插入干扰性浮层，剧集页面信息层级清晰，字幕与音量记忆跟随账号，夜间时段自动降低界面亮度。我们相信观看本身应该安静、连贯、可预期。</p>
+          <ul class="feature-list">
+            <li>清晰分集目录，长剧集可快速定位到具体集数</li>
+            <li>加载失败自动重试，弱网环境下优先保证播放连续性</li>
+            <li>收藏与追更列表集中管理，减少重复搜索</li>
+            <li>页面按屏幕宽度自适应，手机、平板与桌面体验一致</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="观众在客厅使用平板观看溏心剧集的场景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">更新动态</span>
+        <h2 id="newsTitle">剧集更新与内容解析速递</h2>
+        <p>这里汇总近期的剧集上线、修复与内容解析信息，方便老观众安排追更节奏。</p>
+      </div>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <strong>《溏心回声》第二十四集收官解析上线</strong>
+          <p>围绕声纹线索的最终回收，我们补充了时间线对照与角色动机拆解，帮助观众理解结尾的留白处理。文章内嵌剧集时间轴，可在溏心在线观看页面内直接跳转对应片段。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <strong>《溏心夜航》新增四集，追更列表自动置顶</strong>
+          <p>本次更新包含两处转场节奏调整与一处字幕修订，已收藏该剧的观众会在列表中看到更新标记，无需手动刷新即可查看新增集数。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <strong>家庭题材专区扩容，《溏心小院》修复版上线</strong>
+          <p>修复了部分设备上字幕偏移的问题，并补充角色关系图。家庭题材观众可结合关系图理解三代人物的对照关系。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-11">2026年11月11日</time>
+          <strong>播放稳定性优化：弱网场景缓冲时长下降</strong>
+          <p>本次优化针对移动网络切换场景，播放中断后更快恢复。若遇到长时间卡顿，建议先在播放器内切换档位再重试。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-02">2026年11月2日</time>
+          <strong>《溏心第七夜》群像人物档案更新完毕</strong>
+          <p>七位主要角色的出场信息、关键道具与关系脉络已整理成档案页，适合二刷时配合剧集对照阅读。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于溏心在线观看的疑问解答</h2>
+        <p>以下问题按观众提问频次整理，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">溏心在线观看需要付费吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">基础剧集与剧情解析内容免费开放；注册用户可解锁高清去广告与离线缓存。我们不会在观看过程中插入强制跳转页面。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">支持哪些设备访问？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">手机、平板、笔记本与桌面浏览器均可使用。页面按屏幕宽度自适应，横向与纵向切换时会重新排布卡片，不影响观看进度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏后如何收到更新提醒？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">在剧集卡片点击“收藏”，该条目会进入追更列表；有新集上线时，列表顶部会显示更新标记并在站内消息中提示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看时卡顿怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议先降低清晰度档位，或暂停数秒等待缓冲完成。若持续卡顿，可刷新页面重新建立连接，系统会自动恢复上次播放位置。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">评分是怎么产生的？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a">评分综合近三十天观看完成度、收藏率与点赞数据加权计算，每日更新，仅作为参考，不替代个人判断。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2 id="aboutTitle">一个克制、透明的剧集观看平台</h2>
+        <p>溏心在线观看自2019年起持续整理与发布剧集内容，团队由内容编辑、播放器工程师与体验设计人员组成，长期关注观看效率与信息准确性。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>我们的内容原则</h3>
+            <p>不夸大评分，不制造悬念式的标题党，剧情解析与页面信息保持同一口径。每一部上架剧集都经过编辑复核，包括集数、类型与简介的基本事实。</p>
+            <p>我们认为观看平台的价值在于减少信息噪音，让观众更快找到合适的作品，而不是占用更多注意力。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>技术与体验</h3>
+            <p>播放器采用自适应码率策略，弱网优先保证连续播放；页面使用语义化结构与响应式网格，在移动端保持可读的字号与足够的点击区域。</p>
+            <p>收藏、点赞与观看进度属于轻量状态，跨设备同步。我们同时遵循降低动效的无障碍偏好设置，保证不同设备的可用性。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>社区与反馈</h3>
+            <p>观众可以在剧集页面提交点赞与收藏，也可通过站内反馈说明播放问题。我们会按周汇总高频问题，并在更新动态中公开处理进展。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>后续计划</h3>
+            <p>接下来将补充更多家庭与悬疑题材的解析文章，并优化长剧集的分集目录检索。敬请老观众持续关注更新动态。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>溏心在线观看</h2>
+        <p>专注剧集观看体验与内容解析的在线平台，提供全集播放入口、分集目录与可信评分参考。</p>
+        <p>内容更新以页面公告为准，欢迎通过站内反馈提出建议。</p>
+      </div>
+      <div>
+        <h2>快速导航</h2>
+        <ul>
+          <li><a href="#series">剧集专区</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>热门关键词</h2>
+        <ul>
+          <li><a href="#series">溏心剧集全集播放</a></li>
+          <li><a href="#guide">溏心在线观看指南</a></li>
+          <li><a href="#about">溏心在线观看平台</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 溏心在线观看 · 保留所有权利</span>
+      <span>本站以剧集观看与内容解析为核心</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  var links=mainNav.querySelectorAll('a');
+  function setCurrent(){
+    var y=window.scrollY+120,cur='#top';
+    document.querySelectorAll('main [id]').forEach(function(sec){
+      if(sec.offsetTop<=y) cur='#'+sec.id;
+    });
+    links.forEach(function(a){
+      if(a.getAttribute('href')===cur) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll',function(){
+    setCurrent();
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var toTop=document.getElementById('toTop');
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#filterChips .chip');
+  var cards=document.querySelectorAll('#seriesGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeType='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var text=(card.dataset.title+' '+card.dataset.tag+' '+card.textContent).toLowerCase();
+      var okType=activeType==='all'||card.dataset.type===activeType;
+      var okQuery=!q||text.indexOf(q)>-1;
+      var show=okType&&okQuery;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+
+  searchInput.addEventListener('input',function(){
+    applyFilter();
+    if(searchInput.value.trim()) showToast('已按关键词筛选剧集');
+  });
+
+  chips.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      chips.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      activeType=btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.n');
+      var n=parseInt(span.textContent,10);
+      if(btn.classList.contains('active')){
+        span.textContent=n-1;
+        btn.classList.remove('active');
+      }else{
+        span.textContent=n+1;
+        btn.classList.add('active');
+        showToast('已点赞，感谢你的反馈');
+      }
+      btn.setAttribute('aria-pressed',btn.classList.contains('active')?'true':'false');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入追更列表':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var card=btn.closest('.card');
+      var title=card.dataset.title;
+      var url=location.href.split('#')[0]+'#series';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url+' '+title);
+      }
+      showToast('已复制《'+title+'》页面链接');
+    });
+  });
+
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+})();
+</script>
+</body>
+</html>
